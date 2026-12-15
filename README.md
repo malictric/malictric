@@ -17,10 +17,12 @@
 <li>Mikrokontroler dan pemrograman</li>
 <li>Simulasi dan eksperimen</li>
 <li>Dokumentasi proyek</li>
+<li>Program</li>
+<li>Linux</li>
 </ul>
 
 <p>
-<a href="https://malictric.wixsite.com/home">Website Malictric</a>
+<a href="https://malictric.my.id/">Website Malictric</a>
 <br>
 <a href="https://github.com/malictric">Repository Proyek</a>
 </p>
