@@ -25,7 +25,7 @@ Ruang dokumentasi dan eksperimen elektronika yang berisi catatan pembelajaran, p
 
 ### Jelajahi
 
-🌐 [Website Malictric](https://malictric.wixsite.com/home)
+🌐 [Website Malictric](https://malictric.my.id/)
 
 💻 [Repository Proyek](https://github.com/malictric)
 
