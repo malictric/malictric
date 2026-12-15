@@ -6,7 +6,7 @@
 <h1 align="center">MALICTRIC</h1>
 
 <p align="center">
-  Belajar, bereksperimen, dan memahami elektronika.
+  Malictric, Untuk Belajar dan Memahami Elektronika
 </p>
 
 ---
