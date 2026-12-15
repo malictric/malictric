@@ -1,36 +1,36 @@
 
-<div align="center">
-  <img src="malictric-pp.jpg" width="180" alt="Malictric">
-</div>
+<table>
+  <tr>
+    <td width="55%" valign="middle">
+      <h1>MALICTRIC</h1>
+      <p><b>Belajar, bereksperimen, dan memahami elektronika.</b></p>
 
-<h1 align="center">MALICTRIC</h1>
+      <p>
+        Ruang dokumentasi pembelajaran, eksperimen,
+        perancangan rangkaian, dan proyek elektronika.
+      </p>
 
-<p align="center">
-  Malictric, Untuk Belajar dan Memahami Elektronika
-</p>
+      <h3>Fokus</h3>
+      <ul>
+        <li>Dasar dan komponen elektronika</li>
+        <li>Rangkaian dan desain PCB</li>
+        <li>Mikrokontroler dan pemrograman</li>
+        <li>Simulasi dan eksperimen</li>
+        <li>Dokumentasi proyek</li>
+      </ul>
+
+      <p>
+        <a href="https://malictric.wixsite.com/home">Website Malictric</a>
+        ·
+        <a href="https://github.com/malictric">Repository Proyek</a>
+      </p>
+    </td>
+    <td width="45%" align="center">
+      <img src="malictric-pp.jpg" width="100%" alt="Malictric">
+    </td>
+  </tr>
+</table>
 
 ---
 
-### Tentang
-
-Ruang dokumentasi dan eksperimen elektronika yang berisi catatan pembelajaran, perancangan rangkaian, simulasi, serta berbagai proyek.
-
-### Fokus
-
-- Dasar dan komponen elektronika
-- Rangkaian dan desain PCB
-- Mikrokontroler dan pemrograman
-- Simulasi dan eksperimen
-- Dokumentasi proyek
-
-### Jelajahi
-
-🌐 [Website Malictric](https://malictric.my.id/)
-
-💻 [Repository Proyek](https://github.com/malictric)
-
----
-
-<p align="center">
-  <i>Explore. Experiment. Understand.</i>
-</p>
+<p align="center"><i>Jelajahi. Bereksperimen. Pahami.</i></p>
